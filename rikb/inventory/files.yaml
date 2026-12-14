@@ -1,0 +1,16 @@
+revision: 2e39c8d156e155ae99238f25bfc59aeccf6b6c4c
+total: 89
+root_landmarks:
+  - LICENSE
+  - README.md
+file_groups:
+  - extension: .png
+    count: 14
+    kind: PNG
+  - extension: .pdf
+    count: 13
+    kind: PDF
+  - extension: .md
+    count: 1
+    kind: Markdown
+reproduce: git ls-tree -r --name-only <revision>
